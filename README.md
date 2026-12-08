@@ -18,16 +18,19 @@ API REST construida con **Node.js**, **Express** y **MongoDB Atlas (Mongoose)** 
 ## Instalación y ejecución local
 
 ```bash
-# 1. Instalar dependencias
+# 1. Clonar el repositorio
+git clone https://github.com/juan-pousadas-bernardis/ecommerce-backend
+
+# 2. Instalar dependencias
 npm install
 
-# 2. Copiar variables de entorno y completar valores reales
+# 3. Copiar variables de entorno y completar valores reales
 cp .env.example .env
 
-# 3. Cargar usuarios de prueba, categorías y beats iniciales
+# 4. Cargar usuarios de prueba, categorías y beats iniciales
 npm run seed
 
-# 4. Iniciar servidor en modo desarrollo
+# 5. Iniciar servidor en modo desarrollo
 npm run dev
 ```
 
